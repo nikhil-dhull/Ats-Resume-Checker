@@ -351,3 +351,130 @@ Raw: [
       "Write a concise bio highlighting your current student status and key interests/s
 2026-03-22 13:38:08 | WARNING  | app.services.analysis_service:196 - Failed to generate recommendations: 500: AI returned invalid JSON response
 2026-03-22 13:38:08 | INFO     | app.services.analysis_service:125 - Analysis 69bff0a02b3cab781b0a19ea completed in 16.04s
+2026-03-22 16:01:56 | ERROR    | app.services.ai_model_service:53 - Failed to parse Gemini JSON: Expecting value: line 133 column 16 (char 2789)
+Raw: ```json
+{
+  "ats_score": 88,
+  "sections_found": [
+    "PROFESSIONAL SUMMARY",
+    "TECHNICAL SKILLS",
+    "PROJECTS",
+    "CERTIFICATIONS",
+    "ACHIEVEMENTS"
+  ],
+  "skills_extracted": [
+    {
+      "name": "React",
+      "level": "advanced"
+    },
+    {
+      "name": "Node.js",
+      "level": "advanced"
+    },
+    {
+      "name": "Express",
+      "level": "advanced"
+    },
+    {
+      "name": "MongoDB",
+      "level": "advanced"
+    },
+    {
+      "name": "Python",
+      "level": "advanced"
+ 
+2026-03-22 16:05:38 | INFO     | app.database.mongodb:29 - MongoDB connection closed
+2026-03-22 16:05:38 | INFO     | app.database.redis_client:27 - Redis connection closed
+2026-03-22 16:05:38 | INFO     | app.main:27 - 👋 Application shutdown complete.
+2026-03-22 16:05:38 | INFO     | app.database.mongodb:29 - MongoDB connection closed
+2026-03-22 16:05:38 | INFO     | app.database.redis_client:27 - Redis connection closed
+2026-03-22 16:05:38 | INFO     | app.main:27 - 👋 Application shutdown complete.
+2026-03-22 16:05:46 | INFO     | app.main:15 - 🚀 Starting AI Personal Branding Assistant v1.0.0
+2026-03-22 16:05:46 | INFO     | app.main:15 - 🚀 Starting AI Personal Branding Assistant v1.0.0
+2026-03-22 16:05:46 | INFO     | app.database.mongodb:16 - ✅ Connected to MongoDB successfully
+2026-03-22 16:05:46 | INFO     | app.database.mongodb:16 - ✅ Connected to MongoDB successfully
+2026-03-22 16:05:46 | INFO     | app.database.mongodb:47 - ✅ MongoDB indexes created
+2026-03-22 16:05:46 | INFO     | app.database.mongodb:47 - ✅ MongoDB indexes created
+2026-03-22 16:05:46 | INFO     | app.database.redis_client:17 - ✅ Connected to Redis successfully
+2026-03-22 16:05:46 | INFO     | app.database.redis_client:17 - ✅ Connected to Redis successfully
+2026-03-22 16:05:46 | INFO     | app.main:22 - ✅ All services connected. Ready to serve.
+2026-03-22 16:05:46 | INFO     | app.main:22 - ✅ All services connected. Ready to serve.
+2026-03-22 16:06:19 | ERROR    | app.services.ai_model_service:53 - Failed to parse Gemini JSON: Unterminated string starting at: line 16 column 15 (char 402)
+Raw: {
+  "ats_score": 88,
+  "sections_found": [
+    "PROFESSIONAL SUMMARY",
+    "EDUCATION",
+    "TECHNICAL SKILLS",
+    "PROJECTS",
+    "CERTIFICATIONS",
+    "ACHIEVEMENTS"
+  ],
+  "skills_extracted": [
+    { "name": "React", "level": "advanced" },
+    { "name": "Node.js", "level": "advanced" },
+    { "name": "Express", "level": "advanced" },
+    { "name": "MongoDB", "level": "advanced" },
+    { "name": "Python
+2026-03-22 16:08:52 | INFO     | app.database.mongodb:29 - MongoDB connection closed
+2026-03-22 16:08:52 | INFO     | app.database.redis_client:27 - Redis connection closed
+2026-03-22 16:08:52 | INFO     | app.main:27 - 👋 Application shutdown complete.
+2026-03-22 16:08:52 | INFO     | app.database.mongodb:29 - MongoDB connection closed
+2026-03-22 16:08:52 | INFO     | app.database.redis_client:27 - Redis connection closed
+2026-03-22 16:08:52 | INFO     | app.main:27 - 👋 Application shutdown complete.
+2026-03-22 16:08:59 | INFO     | app.main:15 - 🚀 Starting AI Personal Branding Assistant v1.0.0
+2026-03-22 16:08:59 | INFO     | app.main:15 - 🚀 Starting AI Personal Branding Assistant v1.0.0
+2026-03-22 16:08:59 | INFO     | app.database.mongodb:16 - ✅ Connected to MongoDB successfully
+2026-03-22 16:08:59 | INFO     | app.database.mongodb:16 - ✅ Connected to MongoDB successfully
+2026-03-22 16:08:59 | INFO     | app.database.mongodb:47 - ✅ MongoDB indexes created
+2026-03-22 16:08:59 | INFO     | app.database.mongodb:47 - ✅ MongoDB indexes created
+2026-03-22 16:08:59 | INFO     | app.database.redis_client:17 - ✅ Connected to Redis successfully
+2026-03-22 16:08:59 | INFO     | app.database.redis_client:17 - ✅ Connected to Redis successfully
+2026-03-22 16:08:59 | INFO     | app.main:22 - ✅ All services connected. Ready to serve.
+2026-03-22 16:08:59 | INFO     | app.main:22 - ✅ All services connected. Ready to serve.
+2026-03-22 16:09:54 | INFO     | app.services.analysis_service:76 - Fetching GitHub profile: nikhil-dhull
+2026-03-22 16:09:55 | INFO     | app.services.analysis_service:80 - Running AI analysis for analysis_id=69c0145252371c38135db98e
+2026-03-22 16:10:11 | ERROR    | app.services.ai_model_service:53 - Failed to parse Gemini JSON: Unterminated string starting at: line 1 column 4677 (char 4676)
+Raw: {"overall_score": 41, "score_breakdown": [{"category": "Profile Completeness", "score": 10, "max_score": 20, "feedback": "The profile includes a name and a clear bio indicating academic status and interest. However, it lacks crucial elements like a profile picture, location, company, website, and email, which are vital for professional networking and visibility."}, {"category": "Repository Quality", "score": 8, "max_score": 25, "feedback": "One repository ('SmartComplain') has an excellent, deta
+2026-03-22 16:10:11 | ERROR    | app.services.analysis_service:128 - Analysis 69c0145252371c38135db98e failed: 500: AI returned invalid JSON response
+2026-03-22 16:15:59 | INFO     | app.database.mongodb:29 - MongoDB connection closed
+2026-03-22 16:15:59 | INFO     | app.database.redis_client:27 - Redis connection closed
+2026-03-22 16:15:59 | INFO     | app.main:27 - 👋 Application shutdown complete.
+2026-03-22 16:15:59 | INFO     | app.database.mongodb:29 - MongoDB connection closed
+2026-03-22 16:15:59 | INFO     | app.database.redis_client:27 - Redis connection closed
+2026-03-22 16:15:59 | INFO     | app.main:27 - 👋 Application shutdown complete.
+2026-03-22 16:16:10 | INFO     | app.main:15 - 🚀 Starting AI Personal Branding Assistant v1.0.0
+2026-03-22 16:16:10 | INFO     | app.main:15 - 🚀 Starting AI Personal Branding Assistant v1.0.0
+2026-03-22 16:16:10 | INFO     | app.database.mongodb:16 - ✅ Connected to MongoDB successfully
+2026-03-22 16:16:10 | INFO     | app.database.mongodb:16 - ✅ Connected to MongoDB successfully
+2026-03-22 16:16:10 | INFO     | app.database.mongodb:47 - ✅ MongoDB indexes created
+2026-03-22 16:16:10 | INFO     | app.database.mongodb:47 - ✅ MongoDB indexes created
+2026-03-22 16:16:10 | INFO     | app.database.redis_client:17 - ✅ Connected to Redis successfully
+2026-03-22 16:16:10 | INFO     | app.database.redis_client:17 - ✅ Connected to Redis successfully
+2026-03-22 16:16:10 | INFO     | app.main:22 - ✅ All services connected. Ready to serve.
+2026-03-22 16:16:10 | INFO     | app.main:22 - ✅ All services connected. Ready to serve.
+2026-03-22 16:16:31 | ERROR    | app.services.ai_model_service:64 - Parse failed. Raw[:300]: ```json
+{
+  "ats_score": 72,
+  "sections_found": [
+    "PROFESSIONAL SUMMARY",
+    "EDUCATION",
+    "TECHNICAL SKILLS",
+    "PROJECT
+2026-03-22 16:16:42 | INFO     | app.services.analysis_service:76 - Fetching GitHub profile: nikhil-dhull
+2026-03-22 16:16:44 | INFO     | app.services.analysis_service:80 - Running AI analysis for analysis_id=69c015ea532efb9c7a8480fa
+2026-03-22 16:16:51 | ERROR    | app.services.ai_model_service:64 - Parse failed. Raw[:300]: ```json
+{
+  "overall_score": 69,
+  "score_breakdown": [
+    {
+      "category": "Profile Completeness",
+      "score": 14,
+
+2026-03-22 16:16:51 | ERROR    | app.services.analysis_service:128 - Analysis 69c015ea532efb9c7a8480fa failed: 500: AI returned invalid JSON response
+2026-03-22 16:30:32 | INFO     | app.database.mongodb:29 - MongoDB connection closed
+2026-03-22 16:30:32 | INFO     | app.database.redis_client:27 - Redis connection closed
+2026-03-22 16:30:32 | INFO     | app.main:27 - 👋 Application shutdown complete.
+2026-03-22 16:30:33 | INFO     | app.database.mongodb:29 - MongoDB connection closed
+2026-03-22 16:30:33 | INFO     | app.database.redis_client:27 - Redis connection closed
+2026-03-22 16:30:33 | INFO     | app.main:27 - 👋 Application shutdown complete.
