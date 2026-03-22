@@ -296,3 +296,58 @@ Raw: {
 2026-03-22 13:36:03 | INFO     | app.database.mongodb:29 - MongoDB connection closed
 2026-03-22 13:36:03 | INFO     | app.database.redis_client:27 - Redis connection closed
 2026-03-22 13:36:03 | INFO     | app.main:27 - 👋 Application shutdown complete.
+2026-03-22 13:36:09 | INFO     | app.main:15 - 🚀 Starting AI Personal Branding Assistant v1.0.0
+2026-03-22 13:36:09 | INFO     | app.main:15 - 🚀 Starting AI Personal Branding Assistant v1.0.0
+2026-03-22 13:36:09 | INFO     | app.database.mongodb:16 - ✅ Connected to MongoDB successfully
+2026-03-22 13:36:09 | INFO     | app.database.mongodb:16 - ✅ Connected to MongoDB successfully
+2026-03-22 13:36:09 | INFO     | app.database.mongodb:47 - ✅ MongoDB indexes created
+2026-03-22 13:36:09 | INFO     | app.database.mongodb:47 - ✅ MongoDB indexes created
+2026-03-22 13:36:09 | INFO     | app.database.redis_client:17 - ✅ Connected to Redis successfully
+2026-03-22 13:36:09 | INFO     | app.database.redis_client:17 - ✅ Connected to Redis successfully
+2026-03-22 13:36:09 | INFO     | app.main:22 - ✅ All services connected. Ready to serve.
+2026-03-22 13:36:09 | INFO     | app.main:22 - ✅ All services connected. Ready to serve.
+2026-03-22 13:36:51 | ERROR    | app.services.ai_model_service:53 - Failed to parse Gemini JSON: Unterminated string starting at: line 53 column 15 (char 902)
+Raw: {
+  "ats_score": 88,
+  "sections_found": [
+    "PROFESSIONAL SUMMARY",
+    "EDUCATION",
+    "TECHNICAL SKILLS",
+    "PROJECTS",
+    "CERTIFICATIONS",
+    "ACHIEVEMENTS"
+  ],
+  "skills_extracted": [
+    {
+      "name": "React",
+      "level": "intermediate"
+    },
+    {
+      "name": "Node.js",
+      "level": "intermediate"
+    },
+    {
+      "name": "Express",
+      "level": "intermediate"
+    },
+    {
+      "name": "MongoDB",
+      "level": "intermediate"
+    },
+    {
+      "name": "Python",
+  
+2026-03-22 13:37:36 | INFO     | app.services.analysis_service:76 - Fetching GitHub profile: nikhil-dhull
+2026-03-22 13:37:38 | INFO     | app.services.analysis_service:80 - Running AI analysis for analysis_id=69bff0a02b3cab781b0a19ea
+2026-03-22 13:38:08 | ERROR    | app.services.ai_model_service:53 - Failed to parse Gemini JSON: Unterminated string starting at: line 101 column 14 (char 5334)
+Raw: [
+  {
+    "category": "profile_optimization",
+    "priority": "high",
+    "title": "Complete Your GitHub Profile",
+    "description": "Your GitHub profile is often the first impression you make on recruiters and potential collaborators. A complete and professional profile builds credibility and showcases your commitment to your craft.",
+    "action_items": [
+      "Add a clear, professional profile picture.",
+      "Write a concise bio highlighting your current student status and key interests/s
+2026-03-22 13:38:08 | WARNING  | app.services.analysis_service:196 - Failed to generate recommendations: 500: AI returned invalid JSON response
+2026-03-22 13:38:08 | INFO     | app.services.analysis_service:125 - Analysis 69bff0a02b3cab781b0a19ea completed in 16.04s
